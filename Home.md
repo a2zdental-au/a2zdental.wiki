@@ -1,0 +1,5 @@
+<h1 style="text-align: center;"><strong>Quality Dental Care at A2Z Dental Clinic</strong></h1>
+<p><img src="https://a2zdental.com.au/wp-content/uploads/1A5A5045.jpg" width="519" height="346" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>A2Z Dental Clinic is dedicated to providing quality dental care in Emerald and Rockhampton. Their team of experienced dentists offers a wide range of services, ensuring comprehensive care for all patients. As a leading dentist emerald QLD, the clinic focuses on preventive, restorative, and cosmetic dentistry.</p>
+<p></p>
+<p>The clinic's modern facilities and patient-friendly approach make it a preferred choice. Patients looking for a <a href="https://a2zdental.com.au/" target="_blank" rel="noopener"><strong>dentist close to me</strong></a> will find the convenience and expertise they need at A2Z Dental Clinic. In Rockhampton, the clinic is renowned for its high standards and commitment to patient satisfaction. Trust A2Z Dental Clinic for exceptional dental care in Emerald and Rockhampton.</p>
